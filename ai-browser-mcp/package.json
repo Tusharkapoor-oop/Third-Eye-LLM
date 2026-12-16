@@ -1,0 +1,36 @@
+{
+  "name": "ai-browser-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Structured MCP bridge over ego-browser: a background-first, opt-in standalone browser for AI agents.",
+  "bin": {
+    "ai-browser-mcp": "./bin/ai-browser-mcp.mjs",
+    "ai-browser": "./bin/ai-browser.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/ai-browser-mcp.mjs",
+    "doctor": "node ./bin/ai-browser-mcp.mjs --doctor",
+    "control": "node ./bin/ai-browser.mjs",
+    "smoke": "node ./test/smoke.mjs",
+    "interaction": "node ./test/interaction.mjs",
+    "background": "node ./test/background.mjs",
+    "windows": "node ./test/windows.mjs",
+    "open-window": "node ./test/open-window.mjs",
+    "weblens": "node ./test/weblens-probe.mjs",
+    "engine": "node ./test/stability.mjs 4",
+    "stress": "node ./test/tool-stability.mjs 8",
+    "test": "node ./test/smoke.mjs && node ./test/interaction.mjs && node ./test/background.mjs && node ./test/windows.mjs && node ./test/open-window.mjs && node ./test/weblens-probe.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.4.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.4.0"
+  }
+}
