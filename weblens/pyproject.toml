@@ -34,7 +34,7 @@ redis = ["redis>=5,<7"]
 hybrid = [
   "numpy>=1.26,<3",
   "onnxruntime>=1.18,<2",
-  "tokenizers>=0.20,<1",
+  "tokenizers>=0.20,<2",
 ]
 dev = [
   "pytest>=8.3,<10",
